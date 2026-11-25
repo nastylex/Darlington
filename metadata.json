@@ -1,0 +1,6 @@
+{
+  "name": "DARLINGTON — Story of My Life",
+  "description": "Official artist website for Darlington (Ryeko Daniel Kakoba), 17-year-old Ugandan pop artist. Listen to Story of My Life and follow the journey chapter by chapter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

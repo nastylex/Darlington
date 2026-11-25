@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#000000" />
+    <title>DARLINGTON — Story of My Life</title>
+    <meta
+      name="description"
+      content="Darlington (Ryeko Daniel Kakoba) is a 17-year-old Ugandan pop artist making upbeat, motivational music for personal growth. Listen to his debut single, Story of My Life."
+    />
+    <meta property="og:title" content="DARLINGTON — Story of My Life" />
+    <meta
+      property="og:description"
+      content="17-year-old Ugandan pop artist making upbeat, motivational music that pushes you forward. Listen to Story of My Life."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/assets/hanken-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/jb-mono-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      (function (d) {
+        try {
+          if (
+            !matchMedia('(prefers-reduced-motion: reduce)').matches &&
+            'animate' in Element.prototype
+          ) {
+            d.classList.add('is-entering');
+            setTimeout(function () {
+              if (!window.__darlingtonEntrance) d.classList.remove('is-entering');
+            }, 2600);
+          }
+        } catch (e) {}
+      })(document.documentElement);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
